@@ -1,1 +1,1 @@
-* datum: data instance of a dataset without the labels
+* **_datum_**: data instance of a dataset without the labels
