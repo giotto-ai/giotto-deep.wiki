@@ -1,5 +1,5 @@
-`from typing import Any
-
+```
+from typing import Any
 
 class C:
     def f(self):
@@ -24,4 +24,5 @@ d.g()
 
 # Output:
 # Hello from C
-# Hello from D`
+# Hello from D
+```
