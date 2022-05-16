@@ -17,8 +17,6 @@ class D:
     
     # Forward the call of the function f to the object c
     def __getattr__(self, name: str) -> Any:
-        if name in ["g"]:
-            return self.name
         return getattr(self.c, name)
         
 c = C()
